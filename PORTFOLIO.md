@@ -114,7 +114,6 @@ Next.js·Supabase와 AWS EC2의 Judge0을 연결해 풀이부터 제출 이력�
 - **정보처리기사** · 2026.12 취득
 - **AWS Certified Cloud Practitioner** · 2025.12 취득
 - **SQLD** · 2025.09 취득
-- **TOEIC 880 · TOEIC Speaking IH**
 
 ## How I Build
 

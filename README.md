@@ -82,4 +82,3 @@
 - **정보처리기사** (2026.12)
 - **AWS Certified Cloud Practitioner** (2025.12)
 - **SQLD** (2025.09)
-- **TOEIC 880 · TOEIC Speaking IH**
