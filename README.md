@@ -79,7 +79,7 @@
 
 ## 📜 Certifications
 
-- **정보처리기사** — 필기 합격, 2026년 제3회 실기 가채점 합격(최종 발표 대기)
+- **정보처리기사** (2026.12)
 - **AWS Certified Cloud Practitioner** (2025.12)
 - **SQLD** (2025.09)
 - **TOEIC 880 · TOEIC Speaking IH**

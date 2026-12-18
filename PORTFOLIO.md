@@ -111,7 +111,7 @@ Next.js·Supabase와 AWS EC2의 Judge0을 연결해 풀이부터 제출 이력�
 
 ## Certifications
 
-- **정보처리기사** · 필기 합격, 2026년 제3회 실기 가채점 합격(최종 발표 대기)
+- **정보처리기사** · 2026.12 취득
 - **AWS Certified Cloud Practitioner** · 2025.12 취득
 - **SQLD** · 2025.09 취득
 - **TOEIC 880 · TOEIC Speaking IH**
